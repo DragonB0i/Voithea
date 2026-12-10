@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">Voithea</h1>
+<h2 align="center">The setup might take a few minutes, but trust me, it will be worth it!</h2>
 <p align="center"><i>Voi is a voice desk companion for your Android phone. It sits on your desk, announces your emails, plays music, and controls your PC.</i></p>
 
 ---
