@@ -157,4 +157,4 @@ Speech recognition often mishears short phrases. "Code green" may come out as "c
 
 ## Credits
 
-Made by **Yagneswar**. Voi's face and name come from the Greek word for help, *Voithea*.
+Made by **Yagneswar**. Voi's name comes from the Greek word for help, *Voithea*.
